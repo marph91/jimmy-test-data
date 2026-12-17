@@ -144,7 +144,7 @@ Use pipes to compose table rows and cells. Double pipe at the line beginning sta
 | cell 2.1 | cell 2.2 | cell 2.3 |
 | cell 3.1 | cell 3.2 | cell 3.3 |
 
-| fBheading 1fR | fBheading 2fR | fBheading 3fR |
+| **heading 1** | **heading 2** | **heading 3** |
 |:--------------|:-------------:|--------------:|
 | cell 1.1      |   cell 1.2    |      cell 1.3 |
 | cell 2.1      |   cell 2.2    |      cell 2.3 |
@@ -154,7 +154,7 @@ Use pipes to compose table rows and cells. Double pipe at the line beginning sta
 | heading 2 | cell 2.1 | cell 2.2 |
 | heading 3 | cell 3.1 | cell 3.2 |
 
-| fBheadingfR | fBheading 1fR | fBheading 2fR |
+| **heading** | **heading 1** | **heading 2** |
 |:------------|:-------------:|--------------:|
 | heading 1   |   cell 1.1    |      cell 1.2 |
 | heading 2   |   cell 2.1    |      cell 2.2 |
@@ -166,7 +166,7 @@ Without the last pipe, no border:
 | cell 2.1 | cell 2.2 | cell 2.3 |
 | cell 3.1 | cell 3.2 | cell 3.3 |
 
-| fBheading 1fR | fBheading 2fR | fBheading 3fR |
+| **heading 1** | **heading 2** | **heading 3** |
 |:--------------|:-------------:|--------------:|
 | cell 1.1      |   cell 1.2    |      cell 1.3 |
 | cell 2.1      |   cell 2.2    |      cell 2.3 |
@@ -176,7 +176,7 @@ Without the last pipe, no border:
 | heading 2 | cell 2.1 | cell 2.2 |
 | heading 3 | cell 3.1 | cell 3.2 |
 
-| fBheadingfR | fBheading 1fR | fBheading 2fR |
+| **heading** | **heading 1** | **heading 2** |
 |:------------|:-------------:|--------------:|
 | heading 1   |   cell 1.1    |      cell 1.2 |
 | heading 2   |   cell 2.1    |      cell 2.2 |

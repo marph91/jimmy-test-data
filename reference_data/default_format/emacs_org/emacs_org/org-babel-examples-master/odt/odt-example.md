@@ -53,7 +53,7 @@ setting is missing (at least not in LibreOffice). I confirmed that
 the inline block had been included in the exported ODT document
 
     #+BEGIN_ODT
-      <text:soft-page-break/>
+       <text:soft-page-break/>
 
 #+END\_ODT
 
@@ -69,10 +69,10 @@ where I want to use it. And it works!
 
     </office:styles>
      ...
-     <style:style style:name="PageBreak" style:family="paragraph"
-                  style:parent-style-name="Text_20_body">
-       <style:paragraph-properties fo:break-before="page"/>
-     </style:style>
+      <style:style style:name="PageBreak" style:family="paragraph"
+                   style:parent-style-name="Text_20_body">
+        <style:paragraph-properties fo:break-before="page"/>
+      </style:style>
 
 \</office:styles\>
 

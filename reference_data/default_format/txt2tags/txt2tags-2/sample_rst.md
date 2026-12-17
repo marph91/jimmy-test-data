@@ -49,7 +49,7 @@ combination.
 
 We can put a code sample or other pre-formatted text:
 
-    here    is     pre-formatted
+      here    is     pre-formatted
     //marks// are  **not**  ``interpreted``
 
 And also, it's easy to put a one line pre-formatted
